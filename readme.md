@@ -34,6 +34,16 @@ Al llegar a un final aparece el botón **Jugar otra vez**.
 
 Para generar un ejecutable usa **Proyecto → Exportar** y elige la plataforma.
 
+## Publicar en la web
+
+El juego está publicado en <https://tiko-coqui.pages.dev/> (Cloudflare Pages). Para publicar una nueva versión:
+
+```bash
+GODOT="ruta/a/Godot_v4.7.2-stable_win64_console.exe" ./publish.sh
+```
+
+El script exporta el preset **Web** a `exp/`, comprime `index.wasm` (Cloudflare Pages no acepta archivos de más de 25 MiB) y lo sube con `wrangler`. El `index.html` exportado lo descomprime en el navegador. Requiere Node.js y haber iniciado sesión con `npx wrangler login`.
+
 ## Estructura
 
 | Archivo | Contenido |
