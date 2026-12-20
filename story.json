@@ -1,0 +1,43 @@
+{
+  "start": "inicio",
+  "scenes": {
+    "inicio": {
+      "image": "res://assets/inicio.png",
+      "text": "En el bosque de El Yunque vive Tiko, un coquí muy travieso. El sol se esconde y Mamá Coquí le dice: «Tiko, no te alejes. ¡Viene la lluvia!»",
+      "choices": [
+        { "text": "Quedarse con Mamá", "next": "cerca" },
+        { "text": "Seguir a los cucubanos", "next": "cucubanos" }
+      ]
+    },
+    "cerca": {
+      "image": "res://assets/cerca.png",
+      "text": "Tiko se queda con Mamá en la hoja grande. Empieza a llover y cantan juntos: ¡Co-quí! ¡Co-quí!",
+      "lesson": "Escuchar a Mamá nos mantiene seguros."
+    },
+    "cucubanos": {
+      "image": "res://assets/cucubanos.png",
+      "text": "Tiko salta y salta detrás de los cucubanos. ¡Qué bonito brillan! Se aleja más… y más… y más.",
+      "choices": [
+        { "text": "¡Seguir saltando!", "next": "aguacero" }
+      ]
+    },
+    "aguacero": {
+      "image": "res://assets/aguacero.png",
+      "text": "De pronto, ¡cae un aguacero! Ya es de noche. Tiko mira a su alrededor y no sabe dónde está.",
+      "choices": [
+        { "text": "Esconderse bajo una piedra", "next": "perdon" },
+        { "text": "Cantar fuerte: ¡CO-QUÍ!", "next": "canta" }
+      ]
+    },
+    "perdon": {
+      "image": "res://assets/perdon.png",
+      "text": "Tiko pasa la noche con frío y miedo. Al amanecer, Mamá lo encuentra. «Perdón, debí escucharte», dice Tiko. «Te perdono», dice Mamá, y le da un abrazo.",
+      "lesson": "Cuando nos equivocamos, pedir perdón lo arregla."
+    },
+    "canta": {
+      "image": "res://assets/canta.png",
+      "text": "Los cucubanos oyen el canto de Tiko y le alumbran el camino a casa, donde Mamá lo espera. Tiko promete no alejarse más.",
+      "lesson": "Si te pierdes, pide ayuda. ¡Eso es ser valiente!"
+    }
+  }
+}
