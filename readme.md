@@ -36,7 +36,7 @@ Para generar un ejecutable usa **Proyecto → Exportar** y elige la plataforma.
 
 ## Publicar en la web
 
-El juego está publicado en <https://tiko-coqui.pages.dev/> (Cloudflare Pages). Para publicar una nueva versión:
+El juego está publicado en <https://tiko-coqui.pages.dev/> (Cloudflare Pages). Cada `push` a `main` lo vuelve a publicar automáticamente con GitHub Actions (`.github/workflows/deploy.yml`, necesita el secreto `CLOUDFLARE_API_TOKEN`). Para publicar a mano desde tu PC:
 
 ```bash
 GODOT="ruta/a/Godot_v4.7.2-stable_win64_console.exe" ./publish.sh
